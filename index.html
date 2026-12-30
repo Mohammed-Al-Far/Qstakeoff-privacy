@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — QS Takeoff</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #059669;
+    --header-bg: #0f172a;
+    --code-bg: #f1f5f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: #334155;
+      --accent: #34d399;
+      --header-bg: #020617;
+      --code-bg: #0b1120;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  header {
+    background: var(--header-bg);
+    color: #fff;
+    padding: 28px 24px;
+    border-bottom: 3px solid var(--accent);
+  }
+  header .wrap { max-width: 820px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; color: #cbd5e1; font-size: 14px; }
+  main { max-width: 820px; margin: 24px auto 48px; padding: 0 24px; }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+  }
+  h2 {
+    margin: 0 0 10px;
+    font-size: 17px;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+  }
+  p, li { font-size: 14.5px; color: var(--text); }
+  code {
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: Consolas, "Cascadia Code", monospace;
+    font-size: 12.5px;
+  }
+  a { color: var(--accent); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12.5px;
+    padding-bottom: 32px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Privacy Policy — QS Takeoff</h1>
+    <p>Effective Date: December 30, 2026 &nbsp;|&nbsp; Publisher Contact: mohammed_alfar@hotmail.com &nbsp;|&nbsp; Autodesk App ID: 2892068654624295992</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Overview</h2>
+    <p>
+      <strong>QS Takeoff</strong> is a desktop plugin for Autodesk AutoCAD and Civil 3D (2022–2025).
+      All drawings, quantity takeoff data, project indexes (<code>.qsproj.json</code>), and Excel exports remain on your local device or your own chosen cloud drive.
+      The publisher does not operate a backend server or database for QS Takeoff.
+    </p>
+  </section>
+
+  <section>
+    <h2>1. Data Collected, How It Is Collected, and Uses</h2>
+    <ul>
+      <li><strong>License / Entitlement Verification:</strong> To confirm an active purchase, subscription, or trial through the Autodesk Design and Make Marketplace, QS Takeoff reads your signed-in Autodesk account identifier (<code>ONLINEUSERID</code>) from the AutoCAD / Civil 3D session and sends only <code>userid</code> and the plugin's <code>appid</code> (<code>2892068654624295992</code>) over HTTPS to Autodesk's official Entitlement API (<code>https://apps.autodesk.com/webservices/checkentitlement</code>). This data is used solely to verify your license status.</li>
+      <li><strong>Local Preferences:</strong> Your chosen side-palette text size preset (Small / Normal / Medium / Big) is saved locally on your computer in <code>%APPDATA%\QSTakeoff\ui-prefs.json</code>. This file is never transmitted anywhere.</li>
+      <li><strong>No Drawing or Personal Content Collected:</strong> QS Takeoff does <strong>not</strong> collect, upload, or transmit DWG geometry, file names, layer names, project data, Excel exports, email addresses, passwords, or telemetry.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Third-Party Sharing &amp; Protection</h2>
+    <p>
+      QS Takeoff does <strong>not</strong> include analytics tools, advertising networks, or third-party tracking SDKs, and does <strong>not</strong> sell, rent, or share user data with any third parties or affiliates.
+    </p>
+    <p>
+      The only external service contacted by QS Takeoff is Autodesk's official App Store Entitlement API, which receives only your Autodesk <code>ONLINEUSERID</code> and the plugin <code>AppId</code> for license verification. Any processing performed by Autodesk is governed by the
+      <a href="https://www.autodesk.com/company/legal-notices-trademarks/privacy-statement" target="_blank" rel="noopener noreferrer">Autodesk Privacy Statement</a>, which provides equivalent or stronger data protection.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Data Retention &amp; Deletion Policies</h2>
+    <ul>
+      <li><strong>Publisher Servers:</strong> The publisher operates no servers and retains zero user data.</li>
+      <li><strong>In-Memory License Cache:</strong> The result of a license check is cached temporarily in memory during your AutoCAD / Civil 3D session (up to 12 hours for valid results, 45 seconds for failed/offline checks, and up to 7 days offline grace after a successful check in the same session). It is cleared immediately when AutoCAD / Civil 3D closes.</li>
+      <li><strong>Local Files:</strong> You can delete your local palette scale preference at any time by removing <code>%APPDATA%\QSTakeoff\ui-prefs.json</code>. Drawing takeoff data stored inside your DWG files is deleted whenever you remove the takeoff items or delete the DWG file.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Revoking Consent &amp; Deletion Requests</h2>
+    <p>
+      You may revoke permission for license verification requests at any time by signing out of your Autodesk account inside AutoCAD / Civil 3D or by uninstalling QS Takeoff via Windows <strong>Apps &amp; Features</strong> (note that paid/trial features require an active Autodesk Marketplace license verification).
+    </p>
+    <p>
+      For any privacy questions, concerns, or data deletion requests, please contact the publisher at
+      <a href="mailto:mohammed_alfar@hotmail.com">mohammed_alfar@hotmail.com</a>.
+      Because the publisher does not store or retain any personal user data, there is no publisher-held account data to delete; requests will still receive a written confirmation response.
+    </p>
+  </section>
+</main>
+<footer>QS Takeoff v2.2.0 — Privacy Policy (Effective December 30, 2026)</footer>
+</body>
+</html>
